@@ -1,67 +1,70 @@
-# 👋 Hey. You found me.
+# 👋 Oh. Hi. Didn't see you there.
 
-I write code because I like it. That's it. That's the whole reason.
-No hustle. No grind. No "building my personal brand."
-Just me, my keyboard, and an alarming number of open tabs.
+Welcome to my GitHub. Make yourself comfortable, I guess.
+Not too comfortable though.
+
+I code for fun. Just for me. Which I'm sure is a totally foreign concept to some of you.
 
 ---
 
 ## 💼 About jobs
 
-**I am not looking for a job.**
+I'm not looking for a job. 🙂
 
-Not full-time. Not part-time. Not an internship. Not a "quick freelance gig."
-Not a "really exciting opportunity at a fast-growing startup."
+I know, I know. It's *so* hard to believe that someone could have a GitHub
+without wanting to be "reached out to." But here we are!
 
-If your message has the words *"I came across your profile"* in it,
-it's going straight in the trash. I won't read it. I won't reply.
-I won't feel bad about it either.
+I'm sure your opportunity is *very* exciting.
+I'm sure your company is *like a family.*
+I'm sure you came across my profile and *just had to reach out.*
 
-My GitHub is not a resume. It's a junk drawer I happen to let people look at.
+Anyway, I won't be replying. Hope that helps! 😊
 
 ---
 
 ## 🚫 DNI (Do Not Interact)
 
-If you're on this list, keep scrolling. Nothing for you here.
+Not to be dramatic, but some of you really need to hear this.
 
-- **Recruiters.** Yes, you. Yes, even the nice ones. *Especially* the nice ones.
-- **Crypto, NFT, and "Web3" people.** I don't want your token. I don't want your coin. I don't want to "get in early."
-- **Startup founders** who want me to build their app idea for free in exchange for "equity."
-- **"Quick question" people** who then ask four questions and need a whole tutorial.
-- **People who open issues that just say "broken"** or "doesn't work." Broken *how?* Doesn't work *where?* Use your words.
-- **Engagement farmers.** Don't follow me just to unfollow me in a week. I notice.
-- **People who demand updates.** It'll be done when it's done. Maybe never. That's the fun of it.
-- **Anyone who starts with "Not to be rude, but..."** You're about to be rude. We both know it.
+- **Recruiters.** I'm sure you read this far. I'm sure you'll still message me. Love that for you.
+- **Crypto and NFT people.** Wow, another coin! How original. No thank you though.
+- **Startup founders.** Your app idea sounds great! Have you considered building it yourself? Just a thought.
+- **"Quick question" people.** It's never quick. It's never one question. But sure, go off.
+- **People who open issues that just say "broken."** Thank you so much for the detailed report. Really. Very helpful. 🙂
+- **People who follow and then unfollow.** Saw that. It's fine. Totally fine.
+- **People who ask "any updates?"** If there were updates, you'd see them. That's kind of how it works.
+- **Anyone who says "per my last message."** Oh, you want to play that game? Per *my* README, no.
 
 ---
 
 ## ✅ Stuff you CAN do
 
-- ⭐ **Star things.** Makes my day. Costs you nothing.
-- 🍴 **Fork things.** Take it, break it, make it better. Go wild.
-- 🐛 **Open real issues.** Tell me what happened, what you expected, and what you were doing. Screenshots are a love language.
-- 💬 **Be normal.** Honestly, that's the main requirement.
+- ⭐ **Star things.** It's free. Just saying. Not that I'm keeping track.
+- 🍴 **Fork things.** Go ahead. I'm sure yours will be *so* much better.
+- 🐛 **Open real issues.** With actual details. Like an adult. If that's not too much to ask.
+- 💬 **Be normal.** Low bar. Somehow still gets tripped over.
 
 ---
 
 ## 🧠 How I work
 
-- If it works, I'm not touching it.
-- If it doesn't work, I'm also not touching it. I'm staring at it.
-- My commit messages go from "initial commit" to "fixed it" to "ACTUALLY fixed it" to "please."
-- I will start a new project before finishing the old one. This is a feature.
-- Comments in my code are 50% explanation, 50% emotional support.
+- If it works, please don't touch it. Thanks. 🙂
+- If it doesn't work, that's between me and my code.
+- I'll finish my projects eventually. No, I don't need reminders. But thank you for your concern.
+- My code has comments. You're welcome. Not everyone does that, you know.
 
 ---
 
 ## 📬 Contact
 
-You don't need to contact me.
+I'd love to hear from you!*
 
-But if you really, truly, absolutely must, open an issue on one of my repos.
-If you're on the DNI list, I'll know.
+*\*I would not love to hear from you.*
+
+If it's really important, open an issue. I'll get to it.
+At some point. When I feel like it. No rush on my end.
 
 ---
 
-*Thanks for stopping by. Now go touch grass. I'll do it later. Probably.*
+*Thanks for stopping by! It was so nice of you to read this whole thing.
+Most people don't. Anyway. Bye now. 🙂*
