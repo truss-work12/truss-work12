@@ -51,7 +51,7 @@ Not to be dramatic, but some of you really need to hear this.
 - If it works, please don't touch it. Thanks. 🙂
 - If it doesn't work, that's between me and my code.
 - I'll finish my projects eventually. No, I don't need reminders. But thank you for your concern.
-- My code has comments. You're welcome. Not everyone does that, you know.
+- My code has no comments. You're welcome. Not everyone does that, you know.
 
 ---
 
